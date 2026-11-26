@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+.venv-linux/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment / secrets
+.env
+
+# Flask
+instance/
+.webassets-cache
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
